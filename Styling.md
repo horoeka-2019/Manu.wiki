@@ -1,0 +1,32 @@
+Welcome to the Manu wiki!
+
+## Fonts
+
+Font:  Omnes
+
+## Font-sizes
+
+Header font-size: 32 uppercase
+Footer font-size: 32 lowercase
+Profile title-size: 44
+Profile body font-size: 24
+
+## Buttons
+
+Use in-built Grommet buttons 
+Size: we will have to play around with the buttons to see how they look on the page
+
+## Colours:
+
+Background blue:  #29335C
+Header yellow: #F3A712
+Red button: #DB2B39
+White text: #FFF
+
+
+
+
+
+
+
+
