@@ -3,7 +3,7 @@
 For the MVP, there are 5 milestones. Logically they would be worked on in this order:
 1. Backend - Database
 2. Perching component - Static render
-3. BirdInfo component
+3. BirdInfo & BirdProfile components
 4. Instructions component
 5. Perching component - functional
 
