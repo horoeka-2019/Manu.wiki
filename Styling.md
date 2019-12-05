@@ -23,6 +23,11 @@ Header yellow: #F3A712
 Red button: #DB2B39
 White text: #FFF
 
+## Images:
+
+Bird-Circle: 120px wide. 
+Bird-profile-image: 412points wide (this should be a iPhone 6/7/8 screen width). 1242 pixels
+
 
 
 
