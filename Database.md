@@ -24,7 +24,7 @@ Tui are found throughout the North, South and Stewart Islands of New Zealand.
 
 Kererū
 
-These big birds like to eat fruit, leaves, twigs and shoots and can eat so much that they get too full and fall out of trees.  They are very important to our forests as they are the only bird left big enough to swallow seeds.  They then then poo the seeds out later in another place - helping to establish new forests.
+These big birds like to eat fruit, leaves, twigs and shoots and can eat so much that they get too full and fall out of trees.  They are very important to our forests as they are the only bird left big enough to swallow seeds.  They then poo the seeds out later in another place - helping to establish new forests.
 These birds are found all over New Zealand including many offshore islands. 
 
 Pīwakawaka
@@ -42,7 +42,7 @@ Kōtare, also known as sacred kingfisher,  are the only species of kingfisher na
 
 Kakīānau
 
-Kakīānau, also known as black swan, are native to New Zealand.  They became extinct after first human settlement of New Zealand but were reintroduced from Australia in the 1860s. They live throughout New Zealand and live on larger lakes and estuaries.  They are herbivores and like to eat freshwater plants and Zostera.
+Kakīānau, also known as black swan, are native to New Zealand.  They became extinct after the first human settlement of New Zealand but were reintroduced from Australia in the 1860s. They live throughout New Zealand and live on larger lakes and estuaries.  They are herbivores and like to eat freshwater plants and Zostera.
 
 Tōrea Pango
 
@@ -54,7 +54,7 @@ Rosella were introduced from Australia and you can usually hear them coming with
 
 California Quail
 
-Quail like to eat seeds, fruit and leaves.  They feed mainly in the early morning and late afternoon and love to eat seeds spilled from bird feeders - beware of scaring them off though, they are very shy! They are found throughout most of New Zealand. Found on the scrubby edges of rivers, forests, roads and rural gardens.
+Quail like to eat seeds, fruit and leaves.  They feed mainly in the early morning and late afternoon and love to eat seeds spilled from bird feeders - beware of scaring them off though, they are very shy! They are found throughout most of New Zealand on the scrubby edges of rivers, forests, roads and rural gardens.
 
 Thrush
 
