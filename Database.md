@@ -65,4 +65,4 @@ Thrush like to usually eat from the ground, feeding on spiders, snails, slugs an
 Link to bird image that will be saved within our files: public/images
 
 ### Found
-This will toggle on and off linked to whether the user has pushed the 'found' button
+This will toggle on and off linked to whether the user has pushed the 'found' button. The field type is boolean, but sqlite stores it as a 0 or a 1, rather than as true or false. 
