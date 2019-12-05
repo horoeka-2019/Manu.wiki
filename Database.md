@@ -27,10 +27,9 @@ Kererū
 These big birds like to eat fruit, leaves, twigs and shoots and can eat so much that they get too full and fall out of trees.  They are very important to our forests as they are the only bird left big enough to swallow seeds.  They then then poo the seeds out later in another place - helping to establish new forests.
 These birds are found all over New Zealand including many offshore islands. 
 
-Fantail
+Pīwakawaka
 
-Spot these friendly birds by their large tail.
-They build their nests with small materials woven with cobwebs and like to eat moths, flies, beetles and spiders. They also love to have a bird-bath!
+Spot these friendly birds by their large tail. Also known as fantail, these birds build their nests with small materials woven with cobwebs and like to eat moths, flies, beetles and spiders. They also love to have a bird-bath!
 They live all over New Zealand, even in the Chatham Islands.  You can find them in native and introduced forest, farm shelterbelts, orchards as well as suburban parks and gardens.
 
 Ruru
