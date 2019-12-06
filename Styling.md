@@ -1,6 +1,4 @@
-FIXES:  
-Header: remove margins. Add padding to make the header look like the mock ups (height is ?). Remove Anchor link.
-
+# sTyLiNg!!!
 ## Fonts
 
 Font:  Omnes
