@@ -3,6 +3,10 @@
 
 Font:  Omnes
 
+## Header
+
+Size is 90px high (it's either pixels or points! need to google)
+
 ## Margins
 Currently the margin included on the instructions page is 10px on all sides, but there is a standard margin for mobile so it may be worth changing this for consistency across pages  
 
