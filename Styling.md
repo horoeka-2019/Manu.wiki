@@ -3,6 +3,9 @@
 
 Font:  Omnes
 
+## Margins
+Currently the margin included on the instructions page is 10px on all sides, but there is a standard margin for mobile so it may be worth changing this for consistency across pages  
+
 ## Font-sizes
 
 Header font-size: 32 uppercase
