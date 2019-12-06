@@ -14,8 +14,17 @@ Profile body font-size: 24
 
 ## Buttons
 
-Use in-built Grommet buttons 
-Size: we will have to play around with the buttons to see how they look on the page
+React Semantic UI button size='big'
+
+.foundBtnStyle {
+  border-radius: 18px;
+  width: 14rem;
+  height: 3rem;
+  background-color:#F3A712 !important;
+  flex-direction:row; 
+  justify-content:center;
+  color: white !important;
+}
 
 ## Colours:
 
