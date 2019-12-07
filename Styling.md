@@ -1,7 +1,7 @@
 # sTyLiNg!!!
 ## Fonts
 
-Font:  Omnes
+Font:  Omnes Bold
 
 ## Header
 
