@@ -23,3 +23,4 @@ It passes props to a child component BirdCircle as it maps over a returned array
 
 ## BirdCircle
 `child component`
+displays a given bird object's `name` and `image`
