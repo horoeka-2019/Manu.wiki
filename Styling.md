@@ -15,7 +15,8 @@ Currently the margin included on the instructions page is 10px on all sides, but
 Header font-size: 32 uppercase
 Footer font-size: 32 lowercase
 Profile title-size: 44
-Profile body font-size: 24
+Profile body font-size: 22
+Instructions body font-size: 22px
 
 ## Buttons
 
