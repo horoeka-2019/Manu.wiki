@@ -42,7 +42,7 @@ White text: #FFF
 ## Images:
 
 Bird-Circle: 120px wide. 
-Bird-profile-image: 412points wide (this should be a iPhone 6/7/8 screen width). 1242 pixels
+Bird-profile-image: 412px
 
 
 
