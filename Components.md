@@ -35,7 +35,8 @@ Expects `info` and `name` to be passed down as props.
 
 Components included within this are:
 
-### Bird Info Text - renders the specific data relating to that bird.
+### Bird Info Text
+Renders the specific data relating to that bird.
 
 ## Scroll to top component 
 A standard component from react, used to make sure that each page begins at the top.
