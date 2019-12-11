@@ -1,5 +1,6 @@
 We use **Jest** for both our testing library and our test runner.
 As a rule, our tests mock wherever possible, rather than using dependency injection. 
+Our test script has --watchAll, but sometimes this can be unreliable as to picking up the most recent changes to a file, so restart tests to verify results whenever necessary.
 
 ## Serverside routing
  tests use jest.mock's module factory paramter and the supertest package. 
