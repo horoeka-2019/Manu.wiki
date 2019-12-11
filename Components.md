@@ -24,9 +24,11 @@ This is the page which contains the image of the bird, as well as where the user
 
 Components included within this are:
 
-### Bird Info Button - Custom styling associated with the bird info button
+### Bird Info Button
+Custom styling associated with the bird info button
 
-### Bird Profile Title - The title to feed into the bird profile
+### Bird Profile Title 
+The title to feed into the bird profile
 
 ## BirdInfo
 Expects `info` and `name` to be passed down as props.
@@ -35,7 +37,8 @@ Components included within this are:
 
 ### Bird Info Text - renders the specific data relating to that bird.
 
-## Scroll to top component - a standard component from react, used to make sure that each page begins at the top.
+## Scroll to top component 
+A standard component from react, used to make sure that each page begins at the top.
 
 An Example of the way our data is as below, the array should have a length of 20 as that is how many birds we should have.
 ```
