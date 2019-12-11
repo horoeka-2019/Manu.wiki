@@ -13,10 +13,15 @@ font-family: 'Baloo Bhai', cursive !important;
 ## Font-sizes
 
 Header font-size: 1.2rem
+
 Footer font-size: 1.5rem
+
 Profile title-size: 42px
+
 Bird Profile body font-size: 22px
+
 Bird Info title font-size: 44px
+
 Instructions body font-size: 22px
 
 
