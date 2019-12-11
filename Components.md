@@ -31,8 +31,7 @@ Custom styling associated with the bird info button
 The title to feed into the bird profile
 
 ## BirdInfo
-Expects `info` and `name` to be passed down as props.
-
+Accepts the props and feeds them down to the child components, 
 Components included within this are:
 
 ### Bird Info Text
