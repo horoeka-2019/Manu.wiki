@@ -33,18 +33,26 @@ React Semantic UI button size='big'
 ## Colours:
 
 Background blue:  #29335C
+
 Header yellow: #F3A712
+
 Red button: #DB2B39
-White text: #FFF
-Reset green: rgb(17, 151, 51)
+
+White text: #FFFFFF
+
+Reset green: #119733
+
 Not-threatened green: #3A7913
+
 Threatened red: B22222
+
 At-risk orange: #FF7605
 
 
 ## Images:
 
-Bird-Circle: 120px wide. 
+Bird-Circle: 120px wide
+ 
 Bird-profile-image: 515px wide
 
 
