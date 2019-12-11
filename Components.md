@@ -6,21 +6,19 @@ Uses fetch function to call api route to call getBirds db function.
 Contained within Perching are the following components:
 
 ### BirdGrid
-BirdGrid is a stateful component which consumes the api (get route `/`) via the `fetch` function.
-It passes props to a child component BirdCircle as it maps over a returned array of bird objects.
+This component accepts the bird data as props and then maps over them and passes them down to BirdCircle to be rendered
 
 ### BirdCircle
-`child component`
-displays a given bird object's `name` and `image`
+Accepts the data relating to a single bird and then renders each of the circles to appear in the grid. 
 
 ### BirdHeader
 BirdHeader is used across the entire app, the standard header.
 
 ### MainFooter
-This is the main footer containing the count of the birds caught and also has the button linking to the instructions page. 
+This is the main footer containing the count of the birds caught and also has the button linking to the instructions page. It also has condition rendering to change the message if only a single bird has been found so that the grammar is correct.
 
 ## Bird Profile
-This is the page which contains the image of the bird, as well as where the user is able to change the status of the bird to found. 
+This component also accepts the bird data as props and then passes it down to its child components to render. It also contains the found button and all the conditional rendering for that to change the colour and link status if the bird has already been found. It also renders the image and title of each bird.
 
 Components included within this are:
 
@@ -28,7 +26,7 @@ Components included within this are:
 Custom styling associated with the bird info button
 
 ### Bird Profile Title 
-The title to feed into the bird profile
+Accepts the bird name as props and then renders it with specific formatting.
 
 ## BirdInfo
 Accepts the props and feeds them down to the child components, 
