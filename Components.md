@@ -40,6 +40,7 @@ Components included within this are:
 ## Scroll to top component 
 A standard component from react, used to make sure that each page begins at the top.
 
+## Data Example 
 An Example of the way our data is as below, the array should have a length of 20 as that is how many birds we should have.
 ```
 { birds:
