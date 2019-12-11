@@ -1,36 +1,29 @@
 # sTyLiNg!!!
 ## Fonts
 
-Font:  Omnes Bold
+font-family: 'Baloo Bhai', cursive !important;
 
 ## Header
 
-Size is 90px high (it's either pixels or points! need to google)
+48px high
 
 ## Margins
-Currently the margin included on the instructions page is 10px on all sides, but there is a standard margin for mobile so it may be worth changing this for consistency across pages  
+20px
 
 ## Font-sizes
 
-Header font-size: 32 uppercase
-Footer font-size: 32 lowercase
-Profile title-size: 44
-Profile body font-size: 22
+Header font-size: 1.2rem
+Footer font-size: 1.5rem
+Profile title-size: 42px
+Bird Profile body font-size: 22px
+Bird Info title font-size: 44px
 Instructions body font-size: 22px
+
 
 ## Buttons
 
 React Semantic UI button size='big'
 
-.foundBtnStyle {
-  border-radius: 18px;
-  width: 14rem;
-  height: 3rem;
-  background-color:#F3A712 !important;
-  flex-direction:row; 
-  justify-content:center;
-  color: white !important;
-}
 
 ## Colours:
 
@@ -38,11 +31,16 @@ Background blue:  #29335C
 Header yellow: #F3A712
 Red button: #DB2B39
 White text: #FFF
+Reset green: rgb(17, 151, 51)
+Not-threatened green: #3A7913
+Threatened red: B22222
+At-risk orange: #FF7605
+
 
 ## Images:
 
 Bird-Circle: 120px wide. 
-Bird-profile-image: 412px
+Bird-profile-image: 515px wide
 
 
 
