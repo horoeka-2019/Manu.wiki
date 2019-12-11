@@ -5,7 +5,7 @@ Uses fetch function to call api route to call getBirds db function.
 
 Contained within Perching are the following components:
 
-### BirdGrid
+## BirdGrid
 This component accepts the bird data as props and then maps over them and passes them down to BirdCircle to be rendered
 
 ### BirdCircle
